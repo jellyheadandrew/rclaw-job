@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rclaw-job"
+version = "0.0.1"
+description = "ResearchClaw job runner — automated research experiment orchestrator."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "jellyheadandrew" },
+]
+
+[project.urls]
+Homepage = "https://github.com/jellyheadandrew/rclaw-job"
+Repository = "https://github.com/jellyheadandrew/rclaw-job"
